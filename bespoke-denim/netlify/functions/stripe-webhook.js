@@ -240,7 +240,7 @@ exports.handler = async function(event) {
 </table>`;
 
     try {
-      await fetch('https://api.brevo.com/v3/smtp/email', {
+      const notifyRes = await fetch('https://api.brevo.com/v3/smtp/email', {
         method: 'POST',
         headers: {
           'api-key': BREVO_API_KEY,
@@ -254,9 +254,16 @@ exports.handler = async function(event) {
           htmlContent: notifyHtml,
         }),
       });
+      if (!notifyRes.ok) {
+        console.error('Notify email Brevo error:', notifyRes.status, await notifyRes.text());
+      }
     } catch (err) {
       console.error('Notify email error:', err.message);
     }
+  }
+
+  if (!BREVO_API_KEY) {
+    console.error('BREVO_API_KEY is not set — no order emails were sent for', session.id);
   }
 
   return { statusCode: 200, body: 'OK' };
