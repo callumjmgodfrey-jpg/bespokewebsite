@@ -171,7 +171,7 @@ exports.handler = async function(event) {
               </tr>
               <tr style="border-top:0.5px solid #d4d3ce;">
                 <td style="padding:20px 0;vertical-align:top;width:32px;font-family:'Times New Roman',serif;font-size:13px;color:#d4d3ce;">03</td>
-                <td style="padding:20px 0;font-size:13px;line-height:1.7;color:#8a8a84;"><strong style="display:block;color:#141412;font-weight:400;margin-bottom:4px;">I make your jeans</strong>Pattern, cut, and sewn by hand — typically 2 to 4 weeks from when I start.</td>
+                <td style="padding:20px 0;font-size:13px;line-height:1.7;color:#8a8a84;"><strong style="display:block;color:#141412;font-weight:400;margin-bottom:4px;">I make your jeans</strong>Pattern, cut, and sewn by hand — typically 2 to 8 weeks from when I start.</td>
               </tr>
               <tr style="border-top:0.5px solid #d4d3ce;border-bottom:0.5px solid #d4d3ce;">
                 <td style="padding:20px 0;vertical-align:top;width:32px;font-family:'Times New Roman',serif;font-size:13px;color:#d4d3ce;">04</td>
