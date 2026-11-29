@@ -30,8 +30,8 @@
     "url": "https://callumgodfrey.com/order.html",
     "priceCurrency": "NZD",
     "priceSpecification": [
-      { "@type": "PriceSpecification", "price": "500", "priceCurrency": "NZD", "name": "Standard sizing" },
-      { "@type": "PriceSpecification", "price": "550", "priceCurrency": "NZD", "name": "Made to measure" }
+      { "@type": "PriceSpecification", "price": "650", "priceCurrency": "NZD", "name": "Standard sizing" },
+      { "@type": "PriceSpecification", "price": "775", "priceCurrency": "NZD", "name": "Made to measure" }
     ],
     "availability": "https://schema.org/InStock",
     "seller": {
@@ -1014,8 +1014,8 @@ footer {
     <h1 class="product-name" id="l-product-name">14oz Japanese<br>Selvedge</h1>
 
     <div class="product-price-row">
-      <span class="product-price" id="price-standard">NZD $500</span>
-      <span class="product-price-mtm" id="l-price-mtm-note">/ <span id="price-mtm">NZD $550</span> made to measure</span>
+      <span class="product-price" id="price-standard">NZD $650</span>
+      <span class="product-price-mtm" id="l-price-mtm-note">/ <span id="price-mtm">NZD $775</span> made to measure</span>
     </div>
 
     <!-- Currency -->
@@ -1062,15 +1062,15 @@ footer {
           <div class="sizing-option" id="opt-standard" onclick="selectSizing('Standard sizes')">
             <input type="radio" name="sizingType" value="Standard sizes">
             <p class="sizing-option-title" id="l-opt-standard">Standard sizing</p>
-            <p class="sizing-option-price" id="price-opt-standard">NZD $500</p>
+            <p class="sizing-option-price" id="price-opt-standard">NZD $650</p>
           </div>
           <div class="sizing-option" id="opt-mtm" onclick="selectSizing('Made to measure')">
             <input type="radio" name="sizingType" value="Made to measure">
             <p class="sizing-option-title" id="l-opt-mtm">Made to measure</p>
-            <p class="sizing-option-price" id="price-opt-mtm">NZD $550</p>
+            <p class="sizing-option-price" id="price-opt-mtm">NZD $775</p>
           </div>
         </div>
-        <p class="sizing-tier-note" id="l-sizing-tier-note"><strong>Standard ($500):</strong> Fixed block sizing — select your waist and inseam. <strong>Made to measure ($550):</strong> A custom pattern drafted to your exact natural waist, high hip, and inseam in cm.</p>
+        <p class="sizing-tier-note" id="l-sizing-tier-note"><strong>Standard ($650):</strong> Fixed block sizing — select your waist and inseam. <strong>Made to measure ($775):</strong> A custom pattern drafted to your exact natural waist, high hip, and inseam in cm.</p>
         <p class="field-error" id="err-sizing"></p>
 
         <!-- Standard size pickers -->
@@ -1192,7 +1192,7 @@ footer {
 
         <!-- SUBMIT -->
         <button type="submit" class="submit-btn" id="submitBtn">
-          <span id="l-submit">Pay now — NZD $<span id="btn-total">500</span></span>
+          <span id="l-submit">Pay now — NZD $<span id="btn-total">650</span></span>
         </button>
         <p class="submit-note" id="l-submit-note">You'll be taken to Stripe's secure checkout. Card, Apple Pay, and Google Pay accepted.</p>
 
@@ -1260,7 +1260,7 @@ const CATALOG = [
       fr: { eyebrow: '001-A — Indigo brut', productName: '001 Wide Bootcut', desc: 'Coupé et cousu à la main sur commande, en denim indigo brut japonais 14oz. Un style, un tissu. Pas de stock, pas de compromis.', specLead: '2–8 semaines' },
       de: { eyebrow: '001-A — Raw Indigo', productName: '001 Wide Bootcut', desc: 'Von Hand zugeschnitten und genäht aus rohem japanischem 14oz Indigo-Selvedge. Ein Stil, ein Stoff. Kein Lager, keine Abkürzungen.', specLead: '2–8 Wochen' },
     },
-    priceNZD: { standard: 500, mtm: 550 },
+    priceNZD: { standard: 650, mtm: 775 },
     type: 'jeans',
     colour: 'Indigo — 14oz Japanese selvedge',
     leadTime: '2–8 weeks',
@@ -1305,7 +1305,7 @@ const CATALOG = [
       fr: { eyebrow: '001-B — Écru', productName: '001 Wide Bootcut', desc: 'La même silhouette que le Raw Indigo — dans un denim écru naturel. Plus léger de caractère, tout aussi soigné dans sa construction.', specLead: '2–8 semaines' },
       de: { eyebrow: '001-B — Ecru', productName: '001 Wide Bootcut', desc: 'Dieselbe Silhouette wie der Raw Indigo — in natürlichem Ecru-Denim. Leichter im Charakter, ebenso sorgfältig verarbeitet.', specLead: '2–8 Wochen' },
     },
-    priceNZD: { standard: 500, mtm: 550 },
+    priceNZD: { standard: 650, mtm: 775 },
     type: 'jeans',
     colour: 'Ecru — 14oz Japanese denim',
     leadTime: '2–8 weeks',
@@ -1555,7 +1555,7 @@ const translations = {
     currency: 'Prices in',
     specLead: '2–8 weeks',
     sizingLabel: 'Sizing',
-    sizingTierNote: '<strong>Standard ($500):</strong> Fixed block sizing — select your waist and inseam. <strong>Made to measure ($550):</strong> A custom pattern drafted to your exact natural waist, high hip, and inseam in cm.',
+    sizingTierNote: '<strong>Standard ($650):</strong> Fixed block sizing — select your waist and inseam. <strong>Made to measure ($775):</strong> A custom pattern drafted to your exact natural waist, high hip, and inseam in cm.',
     optStandard: 'Standard sizing', optMtm: 'Made to measure',
     measurementsTitle: 'Your measurements', waist: 'Natural waist', hip: 'High hip', inseam: 'Inseam',
     measureHint: 'All in cm. If you\'re not sure how to measure, please double-check before submitting — I can\'t offer remakes for incorrect numbers.',
@@ -1570,7 +1570,7 @@ const translations = {
     tcsReadNote: 'Scroll to read all terms before accepting.',
     tcsCheckbox: 'I\'ve read and agree to the terms & conditions',
     catalogTitle: 'The Store', backBtn: '← Store',
-    submit: 'Pay now — NZD $500', submitting: 'Redirecting…',
+    submit: 'Pay now — NZD $650', submitting: 'Redirecting…',
     submitNote: 'You\'ll be taken to Stripe\'s secure checkout. Card, Apple Pay, and Google Pay accepted.',
     successMsg: "✓ Order received — I'll be in touch via email soon.",
     errorMsg: 'Something went wrong — try again or email me directly.',
@@ -1594,7 +1594,7 @@ const translations = {
     currency: '通貨',
     specLead: '2〜8週間',
     sizingLabel: 'サイズ選択',
-    sizingTierNote: '<strong>スタンダード（$500）：</strong>固定ブロックサイズ — ウエストと股下を選択。<strong>メイドトゥメジャー（$550）：</strong>ウエスト・ハイヒップ・股下（cm）に合わせてパターンを設計。',
+    sizingTierNote: '<strong>スタンダード（$650）：</strong>固定ブロックサイズ — ウエストと股下を選択。<strong>メイドトゥメジャー（$775）：</strong>ウエスト・ハイヒップ・股下（cm）に合わせてパターンを設計。',
     optStandard: 'スタンダードサイズ', optMtm: 'メイドトゥメジャー',
     measurementsTitle: '採寸データ', waist: 'ウエスト', hip: 'ハイヒップ', inseam: '股下',
     measureHint: '単位はcmでご入力ください。不明な場合はご提出前にご確認ください。',
@@ -1632,7 +1632,7 @@ const translations = {
     currency: '통화',
     specLead: '2–8주',
     sizingLabel: '사이즈',
-    sizingTierNote: '<strong>표준 ($500):</strong> 고정 블록 사이즈 — 허리와 안쪽 솔기를 선택. <strong>맞춤 제작 ($550):</strong> 자연 허리, 하이 힙, 안쪽 솔기(cm)로 제작된 맞춤 패턴.',
+    sizingTierNote: '<strong>표준 ($650):</strong> 고정 블록 사이즈 — 허리와 안쪽 솔기를 선택. <strong>맞춤 제작 ($775):</strong> 자연 허리, 하이 힙, 안쪽 솔기(cm)로 제작된 맞춤 패턴.',
     optStandard: '표준 사이즈', optMtm: '맞춤 제작',
     measurementsTitle: '측정 데이터', waist: '자연 허리', hip: '하이 힙', inseam: '안쪽 솔기',
     measureHint: '모든 측정값은 cm 단위로 입력하세요.',
@@ -1670,7 +1670,7 @@ const translations = {
     currency: 'Devise',
     specLead: '2–8 semaines',
     sizingLabel: 'Taille',
-    sizingTierNote: '<strong>Standard (500 $):</strong> Taille fixe — choisissez votre tour de taille et votre entrejambe. <strong>Sur mesure (550 $):</strong> Un patron dessiné sur vos mesures exactes : taille naturelle, tour de hanche haute et entrejambe en cm.',
+    sizingTierNote: '<strong>Standard (650 $):</strong> Taille fixe — choisissez votre tour de taille et votre entrejambe. <strong>Sur mesure (775 $):</strong> Un patron dessiné sur vos mesures exactes : taille naturelle, tour de hanche haute et entrejambe en cm.',
     optStandard: 'Taille standard', optMtm: 'Sur mesure',
     measurementsTitle: 'Vos mesures', waist: 'Tour de taille', hip: 'Tour de hanche haute', inseam: 'Entrejambe',
     measureHint: 'Toutes les mesures en cm. Consultez le guide si vous n\'êtes pas sûr.',
@@ -1708,7 +1708,7 @@ const translations = {
     currency: 'Währung',
     specLead: '2–8 Wochen',
     sizingLabel: 'Größe',
-    sizingTierNote: '<strong>Standard (500 $):</strong> Feste Blockgröße — wählen Sie Taillen- und Beinlänge. <strong>Maßgefertigt (550 $):</strong> Ein nach Ihren genauen Maßen erstelltes Schnittmuster: natürliche Taille, hohe Hüfte und Innenbeinlänge in cm.',
+    sizingTierNote: '<strong>Standard (650 $):</strong> Feste Blockgröße — wählen Sie Taillen- und Beinlänge. <strong>Maßgefertigt (775 $):</strong> Ein nach Ihren genauen Maßen erstelltes Schnittmuster: natürliche Taille, hohe Hüfte und Innenbeinlänge in cm.',
     optStandard: 'Standardgröße', optMtm: 'Maßgefertigt',
     measurementsTitle: 'Ihre Maße', waist: 'Natürliche Taille', hip: 'Hohe Hüfte', inseam: 'Innenbeinlänge',
     measureHint: 'Alle Maße in cm. Nutzen Sie die Maßanleitung bei Unsicherheiten.',
@@ -1746,7 +1746,7 @@ let selectedWaist = null;
 let selectedInseamStd = null;
 let currentRates = {};
 let currentCurrency = 'USD';
-const basePricesNZD = { standard: 500, mtm: 550 };
+const basePricesNZD = { standard: 650, mtm: 775 };
 const shippingRatesNZD = { nz: 20, au: 40, jpkr: 60, namerica: 70, ukeu: 75, row: 85 };
 let selectedShipRegion = null;
 const currencySymbols = { NZD: 'NZD $', AUD: 'AUD $', USD: 'USD $', EUR: '€', GBP: '£', JPY: '¥', KRW: '₩' };
@@ -1770,12 +1770,12 @@ function setMedia(thumb, type, src) {
 async function fetchRates(currency) {
   try {
     const res = await fetch('https://api.frankfurter.app/latest?from=NZD&to=USD,AUD,EUR,GBP,JPY,KRW');
-    if (res.ok) {
-      const data = await res.json();
-      currentRates = { NZD:1, USD:data.rates.USD, AUD:data.rates.AUD, EUR:data.rates.EUR, GBP:data.rates.GBP, JPY:data.rates.JPY, KRW:data.rates.KRW };
-    }
+    if (!res.ok) throw new Error('Rates request failed');
+    const data = await res.json();
+    currentRates = { NZD:1, USD:data.rates.USD, AUD:data.rates.AUD, EUR:data.rates.EUR, GBP:data.rates.GBP, JPY:data.rates.JPY, KRW:data.rates.KRW };
   } catch(e) {
-    currentRates = { NZD:1, USD:0.61, AUD:0.94, EUR:0.56, GBP:0.48, JPY:90, KRW:800 };
+    // Approximate backup rates, used only if the live rates can't be loaded
+    currentRates = { NZD:1, USD:0.58, AUD:0.89, EUR:0.51, GBP:0.44, JPY:88, KRW:820 };
   }
   updatePrices(currency);
 }
@@ -2042,7 +2042,7 @@ document.getElementById('orderForm').addEventListener('submit', async function(e
 // ── Button total ──
 const SHIP_NZD = { nz: 20, au: 40, jpkr: 60, namerica: 70, ukeu: 75, row: 85 };
 function getBtnTotal() {
-  const base = selectedSizing === 'Made to measure' ? 550 : 500;
+  const base = selectedSizing === 'Made to measure' ? basePricesNZD.mtm : basePricesNZD.standard;
   const ship = selectedShipRegion ? (SHIP_NZD[selectedShipRegion] || 0) : 0;
   return base + ship;
 }

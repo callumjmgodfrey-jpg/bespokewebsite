@@ -5,12 +5,12 @@ const PRODUCT_CATALOG = {
   '001-indigo': {
     name: '001 Wide Bootcut — Raw Indigo',
     type: 'jeans',
-    basePricesNZD: { standard: 500, mtm: 550 },
+    basePricesNZD: { standard: 650, mtm: 775 },
   },
   '001-ecru': {
     name: '001 Wide Bootcut — Ecru',
     type: 'jeans',
-    basePricesNZD: { standard: 500, mtm: 550 },
+    basePricesNZD: { standard: 650, mtm: 775 },
   },
   'canvas-tote': {
     name: 'Canvas Tote — Natural',
